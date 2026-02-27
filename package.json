@@ -1,0 +1,26 @@
+{
+  "name": "egginc-cli",
+  "version": "0.2.0",
+  "description": "Token-efficient CLI for pulling and querying Egg, Inc. protobuf API data.",
+  "type": "module",
+  "bin": {
+    "egginc": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "postbuild": "chmod +x dist/cli.js",
+    "dev": "node --enable-source-maps dist/cli.js --help",
+    "start": "node dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pako": "^2.1.0",
+    "protobufjs": "^7.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  },
+  "license": "MIT"
+}
